@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Parietal but not temporoparietal alpha-tACS modulates endogenous visuospatial attention",
+  "description": "EEG dataset from a within-subject transcranial alternating current stimulation (tACS) study testing whether alpha-frequency stimulation of dorsal parietal or ventral temporoparietal nodes modulates visuospatial attention. Twenty-five participants completed left and right parietal, left and right temporoparietal, and sham stimulation in five sessions, with endogenous and exogenous attention tasks performed during stimulation. Resting EEG was recorded immediately before and after stimulation to assess offline alpha power.",
+  "methods_description": "Each participant completed five sessions (four tACS conditions at the individual alpha frequency plus sham). Behavioral endogenous and exogenous visuospatial attention tasks were run during stimulation. EEG was recorded with Brain Products amplifiers at 1000 Hz immediately before and after tACS.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Kemmerer, Selma K.": {
       "orcid": "0000-0003-3755-2258",
@@ -44,49 +49,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.34894/OUVYI5",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1016/j.cortex.2022.01.021",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001128",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001128",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Parietal but not temporoparietal alpha-tACS modulates endogenous visuospatial attention",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "4.16 GB (693 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "EEG recordings from 25 participants who received alpha-frequency transcranial alternating current stimulation (tACS) over left and right dorsal parietal and ventral temporoparietal sites, plus a sham condition, in five separate sessions. The study tested whether stimulation of the dorsal and ventral attention networks differentially modulates endogenous and exogenous visuospatial attention. Resting EEG was recorded before and after stimulation to measure offline alpha power. The deposit is a BIDS conversion of the raw BrainVision recordings.",
-  "methods_description": "Each participant completed four tACS conditions (left and right dorsal parietal, left and right ventral temporoparietal) and a sham condition, with stimulation at the individual alpha frequency. Behavioral endogenous and exogenous visuospatial attention tasks were performed during tACS. EEG was recorded with Brain Products amplifiers at 1000 Hz immediately before and after stimulation.",
   "keywords": [
     {
       "term": "EEG"
@@ -112,5 +74,44 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     }
   ],
-  "source_hash": "6a1a6901e1a4960de558a5e4e72f16ca2b9221de10b5e106346d9989401e860b"
+  "related_identifiers": [
+    {
+      "identifier": "10.34894/OUVYI5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2022.01.021",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001128",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001128",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "4.16 GB (693 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "8d1cb51e0306efccd221ca149d7f5ae8ed1d135f1502fff6601fd9c95f43c995"
 }
