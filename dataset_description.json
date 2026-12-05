@@ -1,0 +1,29 @@
+{
+  "Name": "Parietal but not temporoparietal alpha-tACS modulates endogenous visuospatial attention",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Kemmerer, Selma K.",
+    "de Graaf, Tom A.",
+    "Ten Oever, Sanne",
+    "Erkens, Mayke",
+    "De Weerd, Peter",
+    "Sack, Alexander T."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.34894/OUVYI5",
+      "URL": "https://dataverse.nl/citation?persistentId=doi:10.34894/OUVYI5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2022.01.021",
+    "https://dataverse.nl/citation?persistentId=doi:10.34894/OUVYI5"
+  ],
+  "EthicsApprovals": [
+    "This experiment was carried out in accordance with the Declaration of Helsinki and was approved by the local Ethics Review Committee Psychology and Neuroscience (ERCPN) (ERCPN number: 177)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

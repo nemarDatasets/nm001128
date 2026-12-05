@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Cortical1	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
+Cortical2	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
+Lower EOG	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
+Upper EOG	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
+Left EOG	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
+Right EOG	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
+Right Mastoid	EEG	uV	0.5305164769729844	70.0	ElectroEncephaloGram	1000.0	good	n/a
