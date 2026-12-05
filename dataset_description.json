@@ -24,7 +24,7 @@
   "EthicsApprovals": [
     "This experiment was carried out in accordance with the Declaration of Helsinki and was approved by the local Ethics Review Committee Psychology and Neuroscience (ERCPN) (ERCPN number: 177)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "DatasetDOI": "10.82901/nemar.nm001128"
 }

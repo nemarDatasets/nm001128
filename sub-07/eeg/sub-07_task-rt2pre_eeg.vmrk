@@ -2,7 +2,7 @@ Brain Vision Data Exchange Marker File, Version 1.0
 
 [Common Infos]
 Codepage=UTF-8
-DataFile=P7_RT2.eeg
+DataFile=sub-07_task-rt2pre_eeg.eeg
 
 [Marker Infos]
 ; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
