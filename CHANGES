@@ -1,3 +1,10 @@
+1.0.2 2026-12-07
+  - Corrected task and run labels. The 22 TASK recordings whose upstream name ends in _1 (for example P2_LI2_TASK_1) had the task label '1'; they are now task-<code><digit>task with run-1 (sub-02_task-li2task_run-1). The upstream _1 suffix is now run-1 for every recording that has it; sub-01_task-li5 (upstream P1_LI5_1) lost it before and is now sub-01_task-li5_run-1. 23 recording sets were renamed together with their .vhdr/.vmrk references, TaskName, events, channels and scans entries; the .eeg data files are unchanged.
+  - No recording was removed: the tree still holds 346 recordings from 25 participants (88.6026 h). Each of the 23 scans.tsv changes replaces the old .vhdr filename of a recording with the new filename of the same recording (one row replaced per file, row counts unchanged); the full upstream-stem / 1.0.1-name / 1.0.2-name map for all 23 renames is in the "Correction for version 1.0.2" section at the end of README.md. Every .eeg file is byte-identical to its upstream file (SHA-256, 346 of 346).
+  - sub-07_task-rt2pre_eeg.vmrk named a data file that does not exist (P7_RT2.eeg); it now names its own .eeg.
+  - README: the version 1.0.1 text is kept verbatim. Corrections to it (label derivation, emptied [Comment] blocks with no replacement note, replaced New Segment dates, CRLF-to-LF line endings, the marker-file reference above, and counts) are given only in the separate "Correction for version 1.0.2" section at the end of README.md, so no original line is removed or reworded.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
