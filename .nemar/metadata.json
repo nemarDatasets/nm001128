@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Parietal but not temporoparietal alpha-tACS modulates endogenous visuospatial attention",
-  "description": "EEG dataset from a within-subject transcranial alternating current stimulation (tACS) study testing whether alpha-frequency stimulation of dorsal parietal or ventral temporoparietal nodes modulates visuospatial attention. Twenty-five participants completed left and right parietal, left and right temporoparietal, and sham stimulation in five sessions, with endogenous and exogenous attention tasks performed during stimulation. Resting EEG was recorded immediately before and after stimulation to assess offline alpha power.",
-  "methods_description": "Each participant completed five sessions (four tACS conditions at the individual alpha frequency plus sham). Behavioral endogenous and exogenous visuospatial attention tasks were run during stimulation. EEG was recorded with Brain Products amplifiers at 1000 Hz immediately before and after tACS.",
+  "description": "EEG recordings from 25 participants in a within-subject study testing whether alpha-frequency transcranial alternating current stimulation (tACS) of the dorsal parietal or ventral temporoparietal cortex modulates visuospatial attention. Each participant completed left and right parietal, left and right temporoparietal, and sham stimulation in five sessions. Resting EEG was recorded immediately before and after stimulation to measure offline alpha power, while endogenous and exogenous attention tasks were performed during tACS. The dataset is a BIDS conversion of the original DataverseNL release.",
+  "methods_description": "Participants received tACS at their individual alpha frequency over left or right dorsal parietal or ventral temporoparietal sites, or sham, in five separate sessions. Behavioral visuospatial attention bias was assessed with endogenous and exogenous attention tasks during stimulation. EEG was recorded with Brain Products amplifiers at 1000 Hz immediately before and after stimulation.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,7 +54,7 @@
       "term": "EEG"
     },
     {
-      "term": "tACS"
+      "term": "transcranial alternating current stimulation"
     },
     {
       "term": "alpha oscillations"
@@ -69,9 +69,9 @@
       "term": "ventral attention network"
     },
     {
-      "term": "Transcranial Direct Current Stimulation",
+      "term": "Attention",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -102,7 +102,7 @@
     "eeg"
   ],
   "sizes": [
-    "4.16 GB (693 files)"
+    "4.16 GB (716 files)"
   ],
   "formats": [
     ".eeg",
@@ -113,5 +113,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8d1cb51e0306efccd221ca149d7f5ae8ed1d135f1502fff6601fd9c95f43c995"
+  "source_hash": "e696d06417d1cde32acdcddc3bc936ed24ad05e8ad75684fca2de1aeb5e4f1fc"
 }
